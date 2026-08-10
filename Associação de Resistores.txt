@@ -1,0 +1,28 @@
+Associação de Resistores
+
+Na eletricidade, pode-se ligar diferentes resistores em basicamente 3 padrões. São elas as ligações em: série, paralelo e misto.
+Para cada tipo, há um jeito diferente de calcular a resistência equivalente dessas associações.
+
+
+Série:
+Nesse tipo de ligação os resistores são ligados com a saída de um na entrada do próximo, formando uma sequência de um em série do outro, exemplo:
+Sua resistência equivalente se dá pela soma de todos os resistores.
+No diagrama acima, caso R1=680Ω, R2=2.2KΩ, R3=120Ω, sua resistência equivalente se daria pela soma: R1+R2+R3 -> 680+2200+120 = 3KΩ.
+
+
+Paralelo:
+Na ligação em paralelo, os resistores são ligados conectando todas as entradas entre e todas as saídas também. Exemplo:
+Sua resistência equivalente se dá pela verificação de em qual regra o circuito.
+
+1° Regra: Todos os resistores tem o mesmo valor de resistência.
+-> Nesse caso basta utilizar o valor em comum dos resistores, e dividir pela quantidade de resistores. Como exemplo do diagrama acima, caso a resistência de R1, R2 e R3 fosse de 3KΩ, sua resistência total seria de: 3000/qtde -> 300/3 -> 1KΩ.
+
+2° Regra: Circuito tem somente 2 resistores, mas com valores diferentes.
+-> Nesse caso, basta dividir a multiplicação dos 2 resistores pela soma dos mesmos. Em um exemplo aonde R1=20Ω e R2=30Ω, sua resistência equivalente se daria por: R1xR2/R1+R2 -> (20x30)/(20+30) = 600/50 -> 12Ω
+
+3° Regra: Circuito com mais de 2 resistores, e valores diferentes.
+-> Nesse último caso, aplicamos a seguinte fórmula: 1/(1/R1)+(1/R2)+(1/R3)...(1/N) -> Sendo N = o número total de resistores.
+
+
+Misto:
+No circuito misto, temos a junção do série e do paralelo. Para calcular sua resistência equivalente, basta separar em blocos, analisando aonde cada associação se encaixar e resolver cada um separadamente. Exemplo:
